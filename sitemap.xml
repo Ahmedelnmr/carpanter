@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:mobile="http://www.google.com/schemas/sitemap-mobile/1.0"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <!-- Home Page -->
+  <url>
+    <loc>https://carpenter-kuwait.online/</loc>
+    <lastmod>2026-08-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <mobile:mobile/>
+    <image:image>
+      <image:loc>https://carpenter-kuwait.online/Images/فك%20وتركيب%20غرم%20النوم.jpg</image:loc>
+      <image:title>نجار فك وتركيب غرف نوم الكويت</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://carpenter-kuwait.online/Images/تحريك%20الأثاث.jpg</image:loc>
+      <image:title>خدمات تحريك ونقل الأثاث بالكويت</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://carpenter-kuwait.online/Images/تغليف%20الأثاث.jpg</image:loc>
+      <image:title>خدمات تغليف الأثاث بالكويت</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://carpenter-kuwait.online/Images/تخزين%20الأثاث.jpg</image:loc>
+      <image:title>نقل الأثاث والأغراض التالفة بالكويت</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://carpenter-kuwait.online/Images/تصليح%20الأثاث.jpg</image:loc>
+      <image:title>نجار تصليح أثاث منزلي الكويت</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://carpenter-kuwait.online/Images/فك%20وتركيب%20الكبتات.jpg</image:loc>
+      <image:title>نجار تصليح كبتات الكويت</image:title>
+    </image:image>
+  </url>
+
+</urlset>
